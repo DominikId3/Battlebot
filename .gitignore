@@ -1,5 +1,21 @@
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+lib/deps/
+
+# VS Code
+.vscode/.browse.vc.db
+.vscode/.sconsign.idx
+.vscode/ipch/
+
+# Betriebssysteme
+Thumbs.db
+.DS_Store
 # Prerequisites
 *.d
+
+# standard c++ ignores 
 
 # Compiled Object files
 *.slo
